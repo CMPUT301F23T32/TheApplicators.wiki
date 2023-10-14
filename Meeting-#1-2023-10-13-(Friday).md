@@ -7,3 +7,11 @@ Notes:
 4. Created the wiki pages for meeting minutes, CRC cards, UI mockups and story board.
 
 
+Division of work:
+Noor, Kendrick, Dasom - UI mockups and story board
+Nandini, Jaskeerat, Marzia - CRC cards
+
+
+
+
+
