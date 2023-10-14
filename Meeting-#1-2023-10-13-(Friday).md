@@ -8,8 +8,8 @@ Notes:
 
 
 Division of work:
-Noor, Kendrick, Dasom - UI mockups and story board
-Nandini, Jaskeerat, Marzia - CRC cards
+* Noor, Kendrick, Dasom - UI mockups and story board
+* Nandini, Jaskeerat, Marzia - CRC cards
 
 
 
