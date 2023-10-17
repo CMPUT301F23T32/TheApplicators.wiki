@@ -2,11 +2,11 @@ To document initial object-oriented analysis using CRC cards, focusing on the mo
 
 
 Classes: 
-Owner - Nandini
-Tags - Nandini
+* Owner - Nandini
+* Tags - Nandini
 
-Item - Marzia
-ItemsList -Marzia
+* Item - Marzia
+* ItemsList -Marzia
 
-Photograph - Jaskeerat
-Scanner - Jaskeerat
+* Photograph - Jaskeerat
+* Scanner - Jaskeerat
