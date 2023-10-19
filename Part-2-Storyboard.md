@@ -3,9 +3,8 @@ Link to Figma: https://www.figma.com/files/team/1294822433720663889/CMPUT-301-Pr
 Complete:
 Dasom - Photographs
 Kendrick - List of items
-Noor - Items
+Noor - Items, Scanning
 
 To do:
 Tags (Dasom)
-Scanning (Noor)
 User Profile (Kendrick)
