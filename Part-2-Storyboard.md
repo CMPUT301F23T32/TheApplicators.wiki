@@ -23,7 +23,7 @@ Comments: The scan_item frame was set close to the items but sort of a standalon
 ### Tags
 <img width="600" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a76b6b2-f6bd-472c-b242-3f3842c4f951">
 
-Comments: The filter tag functionalities are grouped together because adding one or more new tags to an item is an interconnected task. As shown above the screenshot shows the the process of adding and selecting a multitude 
+Comments: The filter tag functionalities are grouped together because adding one or more new tags to an item is an interconnected task. As shown above the screenshot shows the the process of adding and selecting a multitude of tags to an item. The frames include adding a new tag, applying them to an item (03.02.01) and Letting the user select a multiple amount of tags to an item (03.03.01).
 
 
 
@@ -33,6 +33,8 @@ Comments: The filter tag functionalities are grouped together because adding one
 <img width="700" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/2ba283a6-b0af-4736-9b8a-133097efbc2c">
 
 Comments: 
+
+
 
 ### List of Items (US 02.01.01 and US 02.02.01)
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/0b476a24-fd20-43aa-9585-d1619279bcbb)
