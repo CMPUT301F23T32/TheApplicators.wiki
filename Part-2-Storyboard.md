@@ -23,7 +23,7 @@ Comments: The scan_item frame was set close to the items but sort of a standalon
 ### Tags
 <img width="600" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a76b6b2-f6bd-472c-b242-3f3842c4f951">
 
-Comments: 
+Comments: The 
 
 
 
@@ -31,3 +31,5 @@ Comments:
 <img width="200" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a0ae6e5-96aa-4a32-a455-a7daedb16354">
 <img width="402" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/542cfe10-a4aa-4f4f-9d95-1755fab2c7ae">
 <img width="700" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/2ba283a6-b0af-4736-9b8a-133097efbc2c">
+
+Comments: 
