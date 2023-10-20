@@ -21,7 +21,7 @@ Add an item with date, brief description, make, model, serial number, estimated 
 Edit the details of the item | Owner
 Delete an item | Photographs
   | Scanner
-  | Tags
+  | Tag
 </div>
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-fcba6faf-7fff-9390-dd69-8bab72cbc72c">
 
@@ -32,7 +32,7 @@ Maintain records of all the items with its details | Item
   | Owner
   | Scanner
   || Photographs
-| Tag
+|| Tag
 
 </div>
 
