@@ -52,3 +52,21 @@ Maintain records of all the items with its details | Item
 | Responsibilities       | Collaborators |
 | Take photo from camera | Photographs|
 ||Owner|
+
+
+| Class: Photographs||
+| ---------------------- |--|
+| Responsibilities       | Collaborators |
+| Attach photo/s to an item from Gallery. | TakePhoto|
+| Attach photo taken from camera to an item using TakePhoto. | Items|
+| Delete photo/s from an item. | Owner|
+||ItemDatabase|
+
+| Class: Scanner||
+| ---------------------- |--|
+| Responsibilities       | Collaborators |
+| Recognize number from photo and specify serial number of item. | Items|
+| Identify project barcode and display item description to User. | Owner|
+||ItemDatabase|
+
+
