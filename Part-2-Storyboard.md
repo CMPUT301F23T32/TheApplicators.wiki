@@ -50,8 +50,9 @@ If the Filter button is pressed in Screen 1, the user is taken to Screen 2 where
 
 ### Tags
 <img width="600" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a76b6b2-f6bd-472c-b242-3f3842c4f951">
+<img width="600" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/fedac26f-f368-4e40-a6c9-1fe758d22f5e">
 
-Comments: The filter tag functionalities are grouped together because adding one or more new tags to an item is an interconnected task. As shown above the screenshot shows the the process of adding and selecting a multitude of tags to an item. The frames include adding a new tag, applying them to an item (03.02.01) and Letting the user select a multiple amount of tags to an item (03.03.01).
+Comments: The filter tag functionalities are grouped together because adding one or more new tags to an item is an interconnected task. As shown above the screenshot shows the the process of adding and selecting a multitude of tags to an item. The frames include adding a new tag, applying them to an item (03.02.01) and Letting the user select a multiple amount of tags to an item (03.03.01). 
 
 
 
