@@ -42,6 +42,7 @@ Maintain records of all the items with its details | Item
 |Responsibilities | Collaborators|
 |Contains the description of the tag| Item |
 |Connects tags and items by allowing user to label item(s) using tags |Owner|
+||ItemDatabase|
 
 | Class: TagsList | |
 |-------------------|--|
