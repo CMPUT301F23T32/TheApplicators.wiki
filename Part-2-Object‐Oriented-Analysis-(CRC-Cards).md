@@ -18,7 +18,6 @@ Edit the details of the item | Owner
 Delete an item | Photographs
   | Scanner
   | Tags
-
 </div>
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-fcba6faf-7fff-9390-dd69-8bab72cbc72c">
 
