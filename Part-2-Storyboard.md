@@ -33,3 +33,5 @@ Comments: The filter tag functionalities are grouped together because adding one
 <img width="700" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/2ba283a6-b0af-4736-9b8a-133097efbc2c">
 
 Comments: 
+
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/21cc62f7-1952-45c3-a74b-06605b48cab6)
