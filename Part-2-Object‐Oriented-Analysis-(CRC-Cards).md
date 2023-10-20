@@ -27,11 +27,11 @@ Class: Item |  
 -- | --
 Responsibility | Collaborators
 Add an item with date, brief description, make, model, serial number, estimated value, and comment | ItemDatabase
-Edit the details of the item | ItemDisplay
+Edit the details of the item | Owner
 Delete an item | Photographs
   | Scanner
   | Tags
-  | Owner
+  | 
 
 </div>
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-fcba6faf-7fff-9390-dd69-8bab72cbc72c">
