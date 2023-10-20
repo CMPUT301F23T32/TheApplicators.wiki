@@ -58,7 +58,7 @@ Maintain records of all the items with its details | Item
 || ItemsList |
 ||Owner|
 
-| Class: TakePhoto              |
-| ---------------------- |
+| Class: TakePhoto||
+| ---------------------- |--|
 | Responsibilities       | Collaborators |
 | Take photo from camera | Photographs
