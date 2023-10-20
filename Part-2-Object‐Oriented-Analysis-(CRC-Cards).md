@@ -24,12 +24,14 @@ Classes:
 | Class: Tag ||
 |------------|--|
 |Responsibilities | Collaborators|
-|Contains the description of the tag| TagsList |
+|Contains the description of the tag| Item |
+|Connects tags and items by allowing user to label item(s) using tags |Owner|
 
 | Class: TagsList | |
 |-------------------|--|
 |Responsibilities | Collaborators|
 |Contains all the tags created| Tag |
-|Connects tags and items by allowing user to label item(s) using tags | Item |
-|Allows sorting and filtering items by tags| ItemsList |
+|Allows sorting and filtering items by tags| Item |
+|| ItemsList |
+||Owner|
 
