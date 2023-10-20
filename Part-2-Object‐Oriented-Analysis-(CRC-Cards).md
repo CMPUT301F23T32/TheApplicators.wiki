@@ -1,23 +1,10 @@
 To document initial object-oriented analysis using CRC cards, focusing on the most important anticipated classes, their responsibilities, and collaborators.
 
-
-Classes: 
-* Owner - Nandini
-* Tags - Nandini
-
-* Item - Marzia
-* ItemsList -Marzia
-
-* Photograph - Jaskeerat
-* Scanner - Jaskeerat
-
-
-
 | Class: Owner  ||
 | ------------- | ------------- |
 |Responsibilities | Collaborators|
 | Contains all user details - username, list of items and list of tags| Item |
-|      | ItemsList |
+|      | ItemsDatabase|
 |      | Tag           |
 |      | TagsList  |
 |      | Scanner       |
@@ -44,7 +31,9 @@ Maintain records of all the items with its details | Item
   |  
 
 </div>
-| Class: Tag ||
+
+
+| Class: Tag | |
 |------------|--|
 |Responsibilities | Collaborators|
 |Contains the description of the tag| Item |
@@ -61,4 +50,5 @@ Maintain records of all the items with its details | Item
 | Class: TakePhoto||
 | ---------------------- |--|
 | Responsibilities       | Collaborators |
-| Take photo from camera | Photographs
+| Take photo from camera | Photographs|
+||Owner|
