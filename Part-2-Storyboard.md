@@ -9,7 +9,7 @@ Noor - Items, Scanning
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/6609ad77-1956-4a26-8640-9e11db9a1da3)
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/35511849-061b-4079-8b01-b94328ed8f3f)
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/bcae5dac-b951-4619-b81f-78810392bc3e)
-![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/050b4b7e-d373-450b-a4a5-20235d8a4f43)
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/0fe8a8fd-ec86-4f1d-a848-218585e3bb75)
 
 ### Items
 <img width="925" alt="Items" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/76449605/5f5f6548-c99d-4dda-914e-c38e0ea6667c">
