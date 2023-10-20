@@ -30,4 +30,4 @@ Comments:
 ### Photography
 <img width="200" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a0ae6e5-96aa-4a32-a455-a7daedb16354">
 <img width="404" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/542cfe10-a4aa-4f4f-9d95-1755fab2c7ae">
-<img width="900" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/2ba283a6-b0af-4736-9b8a-133097efbc2c">
+<img width="700" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/2ba283a6-b0af-4736-9b8a-133097efbc2c">
