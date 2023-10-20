@@ -28,5 +28,5 @@ Comments:
 
 
 ### Photography
-<img width="900" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a0ae6e5-96aa-4a32-a455-a7daedb16354">
+<img width="200" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/7a0ae6e5-96aa-4a32-a455-a7daedb16354">
 
