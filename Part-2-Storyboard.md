@@ -32,7 +32,7 @@ Comments: The filter tag functionalities are grouped together because adding one
 <img width="402" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/542cfe10-a4aa-4f4f-9d95-1755fab2c7ae">
 <img width="700" alt="Tags" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/145072954/2ba283a6-b0af-4736-9b8a-133097efbc2c">
 
-Comments: 
+Comments: The Photography section has been broken up into multiples. The first image is reliant on the add items function, as users may select and attach images through their phone's gallery (US 04.01.01). The camera function can be  
 
 
 
