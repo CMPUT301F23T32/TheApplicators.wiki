@@ -1,5 +1,10 @@
 Link to Figma: https://www.figma.com/files/team/1294822433720663889/CMPUT-301-Project?fuid=1294823038733170324
 
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/6609ad77-1956-4a26-8640-9e11db9a1da3)
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/35511849-061b-4079-8b01-b94328ed8f3f)
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/bcae5dac-b951-4619-b81f-78810392bc3e)
+
+
 Complete:
 Dasom - Photographs, Tags
 Kendrick - List of items, User profile
