@@ -4,3 +4,7 @@ Complete:
 Dasom - Photographs, Tags
 Kendrick - List of items, User profile
 Noor - Items, Scanning
+
+
+<img width="925" alt="Items" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/76449605/5f5f6548-c99d-4dda-914e-c38e0ea6667c">
+
