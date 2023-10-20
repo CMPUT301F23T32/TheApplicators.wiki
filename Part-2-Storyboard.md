@@ -11,6 +11,8 @@ Noor - Items, Scanning
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/bcae5dac-b951-4619-b81f-78810392bc3e)
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/0fe8a8fd-ec86-4f1d-a848-218585e3bb75)
 
+Please note the rendering of the photo led to mild issues with the bottom image not showing the link back to the list of items homepage.
+
 ### Items
 <img width="925" alt="Items" src="https://github.com/CMPUT301F23T32/TheApplicators/assets/76449605/5f5f6548-c99d-4dda-914e-c38e0ea6667c">
 
