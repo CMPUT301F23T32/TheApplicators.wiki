@@ -10,6 +10,17 @@ Classes:
 
 * Photograph - Jaskeerat
 * Scanner - Jaskeerat
+
+
+
+| Class: Owner  ||
+| ------------- | ------------- |
+|Responsibilities | Collaborators|
+| Contains all user details - username, list of items and list of tags| Item |
+|      | ItemsList |
+|      | Tag           |
+|      | TagsList  |
+|      | Scanner       |
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-eeba5659-7fff-bec0-6b6d-8836cec85681">
 
 Class: Item |  
@@ -23,17 +34,16 @@ Delete an item | Photographs
   | Owner
 
 </div>
+<div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-fcba6faf-7fff-9390-dd69-8bab72cbc72c">
 
+Class: ItemDatabase |  
+-- | --
+Responsibility | Collaborators
+Maintain records of all the items with its details | Item
+  | Owner
+  |  
 
-| Class: Owner  ||
-| ------------- | ------------- |
-|Responsibilities | Collaborators|
-| Contains all user details - username, list of items and list of tags| Item |
-|      | ItemsList |
-|      | Tag           |
-|      | TagsList  |
-|      | Scanner       |
-
+</div>
 | Class: Tag ||
 |------------|--|
 |Responsibilities | Collaborators|
