@@ -28,7 +28,8 @@ Class: ItemDatabase |  
 Responsibility | Collaborators
 Maintain records of all the items with its details | Item
   | Owner
-  |  
+  | Scanner
+  | Photographs
 
 </div>
 
