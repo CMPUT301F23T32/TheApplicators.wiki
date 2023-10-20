@@ -8,6 +8,10 @@ To document initial object-oriented analysis using CRC cards, focusing on the mo
 |      | Tag           |
 |      | TagsList  |
 |      | Scanner       |
+|      | Photographs      |
+|      | TakePhoto      |
+
+
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-eeba5659-7fff-bec0-6b6d-8836cec85681">
 
 Class: Item |  
