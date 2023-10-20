@@ -10,7 +10,16 @@ Notes:
 
 Division of work:
 * Noor, Kendrick, Dasom - UI mockups and story board
-* Nandini, Jaskeerat, Marzia - CRC cards
+
+CRC Cards - Build up on these the general classes
+* Owner - Nandini
+* Tags - Nandini
+
+* Item - Marzia
+* ItemsList -Marzia
+
+* Photograph - Jaskeerat
+* Scanner - Jaskeerat
 
 
 
