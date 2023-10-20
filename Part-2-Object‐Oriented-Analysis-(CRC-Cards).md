@@ -58,11 +58,7 @@ Maintain records of all the items with its details | Item
 || ItemsList |
 ||Owner|
 
-<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-2d79b55a-7fff-801b-a133-e39907101d8b"><div dir="ltr" style="margin-left:-0.75pt;" align="left">
-
-TakePhoto
---
-Responsibilities | Collaborators
-Take photo from camera | PhotographsScanner
-
-</div></b>
+| Class: TakePhoto              |
+| ---------------------- |
+| Responsibilities       | Collaborators |
+| Take photo from camera | Photographs
