@@ -40,11 +40,6 @@ Comments:
 Comments:
 The screen on the left is a sample list of items with all associated requirements from the user stories available. By merit of its existence, it fulfills US 02.01.01 (As an owner, I want to see a list of my items) as a list of the owner's items can be seen. The total estimated value is shown at the bottom of the screen and fulfills US 02.02.01 (As an owner, I want to see the total estimated value of the shown items in the list of items). 
 
-### User Profile (US 06.01.01)
-![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/a2012626-127b-4476-82b3-f9e50e6237e9)
-
-The profile screen on the left can be accessed by pressing the Profile button on the bottom navigation bar, and the list of items screen can be returned to by pressing the Items button on said bar as well. The profile screen shows the user's unique username, thus fulfilling US 06.01.01 (As a user, I want a profile with a unique username.) The user can press the edit button to be brought to the second screen where they can change their username and check if it's unique. If it's not unique, a message indicating such will be brought up, as seen in screen 3, and the name change can be reattempted. If it is unique, as seen in screen 4, the user can press the OK button to change their name, or try a different name, or, as always, press back to return to the main profile page.
-
 ### List of Items (US 02.03.01)
 ![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/9c0b3292-ec8d-48f0-8843-f3947267f40c)
 
@@ -61,4 +56,9 @@ After pressing the sort button in screen 1, the user is brought to screen 2 whic
 
 Comments:
 If the Filter button is pressed in Screen 1, the user is taken to Screen 2 where they can select different filters, such as date range, description keywords, make, and tags. If date range is selected, the respective filter expands into a date range selection with an option to drag a slider or manually adjust values, as seen in Screen 3. If description keywords is selected, it drops down into a text field in which the user can type different keywords they want to search, separated by commas, as seen in Screen 4. Finally, as seen in Screen 5, Make can be selected to dropdown into a checkbox list in which different makes can be selected. The list of makes will be maintained in the backend to populate this checkbox list. In this way, the user can select date range, description keywords, and make as filters, thus fulfilling US 02.05.01, US 02.06.01, and US 02.07.01.
+
+### User Profile (US 06.01.01)
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/a2012626-127b-4476-82b3-f9e50e6237e9)
+
+The profile screen on the left can be accessed by pressing the Profile button on the bottom navigation bar, and the list of items screen can be returned to by pressing the Items button on said bar as well. The profile screen shows the user's unique username, thus fulfilling US 06.01.01 (As a user, I want a profile with a unique username.) The user can press the edit button to be brought to the second screen where they can change their username and check if it's unique. If it's not unique, a message indicating such will be brought up, as seen in screen 3, and the name change can be reattempted. If it is unique, as seen in screen 4, the user can press the OK button to change their name, or try a different name, or, as always, press back to return to the main profile page.
 
