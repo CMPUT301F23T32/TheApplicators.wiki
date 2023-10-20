@@ -34,32 +34,31 @@ Comments: The filter tag functionalities are grouped together because adding one
 
 Comments: 
 
-### List of Items (US 02.01.01 and US 02.02.01) and User Profile (US 06.01.01)
-![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/a6d11c84-36ec-4095-95a9-98d3041f33a6)
-
+### List of Items (US 02.01.01 and US 02.02.01)
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/0b476a24-fd20-43aa-9585-d1619279bcbb)
 
 Comments:
 The screen on the left is a sample list of items with all associated requirements from the user stories available. By merit of its existence, it fulfills US 02.01.01 (As an owner, I want to see a list of my items) as a list of the owner's items can be seen. The total estimated value is shown at the bottom of the screen and fulfills US 02.02.01 (As an owner, I want to see the total estimated value of the shown items in the list of items). 
 
+### User Profile (US 06.01.01)
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/a2012626-127b-4476-82b3-f9e50e6237e9)
 
 The profile screen on the left can be accessed by pressing the Profile button on the bottom navigation bar, and the list of items screen can be returned to by pressing the Items button on said bar as well. The profile screen shows the user's unique username, thus fulfilling US 06.01.01 (As a user, I want a profile with a unique username.) The user can press the edit button to be brought to the second screen where they can change their username and check if it's unique. If it's not unique, a message indicating such will be brought up, as seen in screen 3, and the name change can be reattempted. If it is unique, as seen in screen 4, the user can press the OK button to change their name, or try a different name, or, as always, press back to return to the main profile page.
 
 ### List of Items (US 02.03.01)
-
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/9c0b3292-ec8d-48f0-8843-f3947267f40c)
 
 Comments: From the main item list screen already discussed, a user can press delete item to bring up a checkbox selection option, as seen in screen 2, to select and delete one or multiple items. The user can press the Back button to cancel the deletion and return to screen 1, or press Delete to update the list as seen in screen 3. In this way, the user is able to select items from the list of items and delete the selected items (US 02.03.01)
 
 ### List of items (US 02.04.01)
-
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/2a417b9e-1150-4fa7-9cbe-34be74792399)
 
 Comments: 
 After pressing the sort button in screen 1, the user is brought to screen 2 which allows them to select date, description, make, estimated, or tags as sorting options, with additional functionality of pressing the down or up arrows next to each to choose to sort descending or ascending respectively. After pressing OK with a sorting selection selected, the user is brought to screen 3 with the list sorted appropriately and sorting methodology indicated. If no sorting option is chosen, the user would return to screen 1. In this way, the user is able to sort the list of items by date, description, make, or estimated value by ascending or descending order (US 02.04.01).
 
 ### List of items (US 02.05.01, US 02.06.01, US 02.07.01)
-
+![image](https://github.com/CMPUT301F23T32/TheApplicators/assets/90409891/5d35cfac-a8d4-4be1-a3e3-fe4116830f06)
 
 Comments:
 If the Filter button is pressed in Screen 1, the user is taken to Screen 2 where they can select different filters, such as date range, description keywords, make, and tags. If date range is selected, the respective filter expands into a date range selection with an option to drag a slider or manually adjust values, as seen in Screen 3. If description keywords is selected, it drops down into a text field in which the user can type different keywords they want to search, separated by commas, as seen in Screen 4. Finally, as seen in Screen 5, Make can be selected to dropdown into a checkbox list in which different makes can be selected. The list of makes will be maintained in the backend to populate this checkbox list. In this way, the user can select date range, description keywords, and make as filters, thus fulfilling US 02.05.01, US 02.06.01, and US 02.07.01.
-
-
 
