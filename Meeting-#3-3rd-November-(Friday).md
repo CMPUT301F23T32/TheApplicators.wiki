@@ -1,23 +1,23 @@
 Deliverables for half-way check point
 
 Kendrick
-Adding/editing/deleting of items
-Firebase set up
-Some of tags done
+* Adding/editing/deleting of items
+* Firebase set up
+* Some of tags done
 
 Marzia
-Sorting of items
+* Sorting of items
 
 Noor
-Filtering of items
+* Filtering of items
 
 Nandini
-Gallery photographs
-Photograph class
+* Gallery photographs
+* Photograph class
 
 Dasom
-Camera photographs
-Photograph class
+* Camera photographs
+* Photograph class
 
 Jaskeerat
-Scanning
+* Scanning
