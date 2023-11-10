@@ -1,11 +1,34 @@
 In attendance: all
 
 Notes:
-updates on progress
+Discussed updates on progress
 
-Kendrick - 
-Marzia - 
-Noor - 
-Dasom - Firebase (Upload image to firebase), UML Diagram
-Nandini - UML Diagram, scrum notes
-Jaskeerat - 
+Kendrick - completed
+* Items
+* List of Items
+* Edit Items
+* Add Items
+* Remove Items
+* Connected codebase to firebase
+
+Marzia - completed
+* Sorting of items
+
+
+Noor - working on
+* filtering items
+
+
+Dasom - working on
+* Capturing images on camera
+* Connecting to firebase
+* UML Diagram
+
+Nandini - working on
+* Loading images of gallery
+* Connecting to firebase
+* UML
+
+Jaskeerat - working on
+* scan barcode using camera
+
