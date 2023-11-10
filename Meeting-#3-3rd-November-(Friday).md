@@ -17,8 +17,6 @@ Nandini
 
 Dasom
 * Camera photographs
-* Gallery photographs 
-* FireBase
 * Photograph class
 
 Jaskeerat
