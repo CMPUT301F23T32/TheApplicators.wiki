@@ -6,6 +6,6 @@ updates on progress
 Kendrick - 
 Marzia - 
 Noor - 
-Dasom -
-Nandini - 
+Dasom - Firebase (Upload image to firebase), UML Diagram
+Nandini - UML Diagram, scrum notes
 Jaskeerat - 
