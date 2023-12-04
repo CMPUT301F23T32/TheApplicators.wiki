@@ -1,0 +1,3 @@
+Color scheme:
+
+Font details:
